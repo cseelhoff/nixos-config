@@ -36,6 +36,7 @@
     jq
     nixfmt
     nixpkgs-fmt
+    nodejs
     python3
     wget
     zoxide

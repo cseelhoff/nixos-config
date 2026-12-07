@@ -10,6 +10,7 @@ in
 
   programs = {
     bat.enable = true;
+    direnv = { enable = true; nix-direnv.enable = true; };
     eza = { enable = true; enableZshIntegration = true; git = true; };
     fzf.enable = true;
     zoxide = { enable = true; options = [ "--cmd" "cd" ]; };

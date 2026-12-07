@@ -136,6 +136,13 @@ nix flake update               # optional: refresh inputs
 sudo nixos-rebuild switch --flake ".#$(hostname)"   # or #nixos-gui / #wsl
 ```
 
+Node.js and Python are available system-wide as defaults. Project-specific Nix
+development shells can select different versions. To load a trusted flake's
+environment automatically, put `use flake` in the project's `.envrc`, review
+the project configuration, and run `direnv allow` in that directory. direnv
+unloads the environment when you leave; projects without an approved `.envrc`
+are unaffected.
+
 ## NixOS on Windows 11 / WSL2
 
 This is the WSL deployment path, not the minimal-ISO installation above.
